@@ -38,13 +38,14 @@ Install Pytest+Allure
 Makesure already installed
 ```bash
   pip3 list
-
-  Output:
-  
+```
+Output:
+```bash
   pytest                8.4.2
   selenium              4.35.0
   allure-pytest         2.15.0
 ```
+
 ## How to Run
 
 ```bash
